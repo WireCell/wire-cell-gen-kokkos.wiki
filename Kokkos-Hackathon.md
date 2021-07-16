@@ -18,6 +18,8 @@ srun -n 1 -c 4 --pty shifter ./PPSwork/Wire-Cell/entrypoint.sh
 
  - use `enable_kokkos_cuda` or `enable_kokkos_omp` to use kokkos with different backend.
  - use this script to build: `./build-cmake -j 4`
+ - `export LD_LIBRARY_PATH=<path-to-wire-cell-gen-kokkos>/build/kokkos/:$LD_LIBRARY_PATH`
+ - `export WIRECELL_PATH=<path-to-wire-cell-gen-kokkos>/cfg:$WIRECELL_PATH`
 
 ## unit test
 
