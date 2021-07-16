@@ -1,17 +1,23 @@
 ## build on cori with shifter
 
+### get source code
+
+```bash
+git clone https://github.com/WireCell/wire-cell-gen-kokkos.git
+```
+
 ### run shifter:
 
 ```bash
-shifter --image=hepcce2/larwire-kokkos:2.1 ./PPSwork/Wire-Cell/entrypoint.sh
+shifter --image=hepcce2/larwire-kokkos:2.1 wire-cell-gen-kokkos/container/entrypoint.sh
 ```
 
 ### run shifter with CUDA:
 
 ```bash
 module load cgpu
-salloc -A m2845 -C gpu -c 4 -N 1 --gres=gpu:1 --image=docker:hepcce2/larwire-kokkos:2.1 --module=gpu -t 60
-srun -n 1 -c 4 --pty shifter ./PPSwork/Wire-Cell/entrypoint.sh
+salloc -A m2845 -C gpu -c 4 -N 1 --gres=gpu:1 --image=docker:hepcce2/larwire-kokkos:2.1 --module=gpu -t 120
+srun -n 1 -c 4 --pty shifter wire-cell-gen-kokkos/container/entrypoint.sh
 ```
 
 ### building script using cmake:
