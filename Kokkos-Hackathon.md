@@ -16,7 +16,7 @@ shifter --image=hepcce2/larwire-kokkos:2.1 wire-cell-gen-kokkos/container/entryp
 
 ```bash
 module load cgpu
-salloc -A m2845 -C gpu -c 4 -N 1 --gres=gpu:1 --image=docker:hepcce2/larwire-kokkos:2.1 --module=gpu -t 120
+salloc -A m2845 -C gpu -c 4 -N 1 --gres=gpu:1 --image=docker:hepcce2/larwire-kokkos:2.1 --module=gpu -t 60
 srun -n 1 -c 4 --pty shifter wire-cell-gen-kokkos/container/entrypoint.sh
 ```
 
