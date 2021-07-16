@@ -1,14 +1,19 @@
-## prerequisites
- - Need to have access to a `Wire-Cell Toolkit` build and its dependencies.
- - Need to have access to a `Kokkos` build.
-
 ## build on cori with shifter
 
-[Shifter usage for Cori](https://github.com/hep-cce2/PPSwork/blob/master/Wire-Cell/Shifter.md)
+### run shifter:
 
-Within shifter container:
+```bash
+shifter --image=hepcce2/larwire-kokkos:2.1 ./PPSwork/Wire-Cell/entrypoint.sh
+```
 
-building script using cmake:
+###run shifter with CUDA:
+
+```bash
+salloc -A m2845 -C gpu -c 4 -N 1 --gres=gpu:1 --image=docker:hepcce2/larwire-kokkos:2.1 --module=gpu -t 60
+srun -n 1 -c 4 --pty shifter ./PPSwork/Wire-Cell/entrypoint.sh
+```
+
+###building script using cmake:
 ```bash
 ./build-cmake
 ```
