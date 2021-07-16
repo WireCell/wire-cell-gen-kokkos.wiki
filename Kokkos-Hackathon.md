@@ -41,40 +41,5 @@ B: nrep: 1 avg: 2.08 ms.
 
 ## full test running `wire-cell` as plugin of `LArSoft`
 
-
-### download `wire-cell-data`
-
-`wire-cell-data` contains needed data files, e.g. geometry files, running full tests.
-
-```
-git clone https://github.com/WireCell/wire-cell-data.git
-```
-
-### $WIRECELL_PATH
-
-`wire-cell` searches pathes in this env var for configuration and data files.
-
-for bash, run something like this below:
-
-```
-export WIRECELL_PATH=$WIRECELL_FQ_DIR/wirecell-0.14.0/cfg # main cfg
-export WIRECELL_PATH=$WIRECELL_DATA_PATH:$WIRECELL_PATH # data
-export WIRECELL_PATH=$WIRECELL_GEN_KOKKOS_INSTALL_PATH/share/wirecell/cfg:$WIRECELL_PATH # gen-kokkos
-
-```
-Variable meaning:
- - `$WIRECELL_FQ_DIR` is a variable defined developing in Kyle's container or `setup wirecell` in a Fermilab ups system, current version is `0.14.0`, may upgrade in the future.
- - `WIRECELL_DATA_PATH` refer to the git repository cloned from the previous step
- - `WIRECELL_GEN_KOKKOS_INSTALL_PATH` refer to the install path of the `wire-cell-gen-kokkos` standalone package.
-
-### $LD_LIBRARY_PATH
-
-```
-export LD_LIBRARY_PATH=$WIRECELL_GEN_KOKKOS_INSTALL_PATH/lib64/:$LD_LIBRARY_PATH
-```
-
-
-### run
-
- - input: a root file (refered to as [`g4.root`](https://github.com/hep-cce2/PPSwork/blob/master/Wire-Cell/examples/g4.root) below) containing Geant4 energy depo (`sim::SimEnergyDeposits`)
+ - sample input file (referred as `g4.root` below): https://www.phy.bnl.gov/~yuhw/wire-cell-pps/kokkos-hackathon/sample/
  - in the example folder: `lar -n 1 -c sim.fcl g4.root`
