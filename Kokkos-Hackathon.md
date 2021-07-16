@@ -6,17 +6,18 @@
 shifter --image=hepcce2/larwire-kokkos:2.1 ./PPSwork/Wire-Cell/entrypoint.sh
 ```
 
-###run shifter with CUDA:
+### run shifter with CUDA:
 
 ```bash
+module load cgpu
 salloc -A m2845 -C gpu -c 4 -N 1 --gres=gpu:1 --image=docker:hepcce2/larwire-kokkos:2.1 --module=gpu -t 60
 srun -n 1 -c 4 --pty shifter ./PPSwork/Wire-Cell/entrypoint.sh
 ```
 
-###building script using cmake:
-```bash
-./build-cmake
-```
+### building script using cmake:
+
+ - use `enable_kokkos_cuda` or `enable_kokkos_omp` to use kokkos with different backend.
+ - use this script to build: `./build-cmake -j 4`
 
 ## unit test
 
