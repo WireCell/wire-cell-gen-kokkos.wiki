@@ -5,7 +5,7 @@ git clone https://github.com/WireCell/wire-cell-toolkit.git
 cd wire-cell-toolkit
 ```
 
- - configure
+ - configure (assuming all the dependencies are ready and env variables are set following the UPS style)
 ```
 ./wcb configure \
 --with-tbb="$TBBROOT" \
