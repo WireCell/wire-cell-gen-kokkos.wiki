@@ -27,7 +27,7 @@ cd wire-cell-toolkit
 --with-spdlog-lib="$SPDLOG_LIB" \
 --prefix=<path-to-install>
 ```
-> **Note: current wire-cell-toolkit needs tbb version > 2021.1.1. The one in [the current container](https://hub.docker.com/layers/hepcce2/larwire-kokkos/2.1/images/sha256-f880b5d9ad9ccf68805f13303748beb99102b79af139be090df9c7ab212907bf?context=explore) is older than this. So one needs to build [tbb](https://github.com/oneapi-src/oneTBB) for this.**
+> **Note: current wire-cell-toolkit needs tbb version > 2021.1.1. The one in [the current container](https://hub.docker.com/layers/hepcce2/larwire-kokkos/2.1/images/sha256-f880b5d9ad9ccf68805f13303748beb99102b79af139be090df9c7ab212907bf?context=explore) is older than this. So one needs to build [tbb](https://github.com/oneapi-src/oneTBB) first.**
 > tbb building tip: cmake configuration from [here](https://cdcvs.fnal.gov/redmine/projects/build-framework/repository/tbb-ssi-build)
 > ```
 > cmake ../oneTBB\
