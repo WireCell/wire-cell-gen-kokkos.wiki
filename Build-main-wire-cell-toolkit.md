@@ -11,7 +11,6 @@ cd wire-cell-toolkit
 --with-tbb="$TBBROOT" \
 --with-jsoncpp="$JSONCPP_FQ_DIR" \
 --with-jsonnet="$JSONNET_FQ_DIR" \
---with-jsonnet="/home/yuhw/jsonnet/install/" \
 --with-eigen-include="$EIGEN_DIR/include/eigen3/" \
 --with-root="$ROOTSYS" \
 --with-fftw="$FFTW_FQ_DIR" \
