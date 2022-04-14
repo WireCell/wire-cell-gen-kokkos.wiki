@@ -1,7 +1,8 @@
-inputs: `depos.tar.bz2`
-e.g.: https://www.phy.bnl.gov/~yuhw/kokkos/sample/wire-cell-sio/pdsp/cosmic-500/1/
+## Inputs: depos in tar files
+e.g.: https://www.phy.bnl.gov/~yuhw/kokkos/sample/wire-cell-sio/pdsp/cosmic-500/1/depos.tar.bz2
 
-cmd:
+## Run
+In example:
 ```
 wire-cell -l stdout -L debug \
 -V input="depos.tar.bz2" \
