@@ -6,6 +6,9 @@ e.g.: https://www.phy.bnl.gov/~yuhw/kokkos/sample/wire-cell-sio/pdsp/cosmic-500/
 git clone https://github.com/WireCell/wire-cell-gen-kokkos.git
 git clone https://github.com/WireCell/wire-cell-toolkit.git
 git clone https://github.com/WireCell/wire-cell-data.git
+```
+
+```
 echo WIRECELL_PATH=<path-to-wire-cell-gen-kokkos>/cfg:<path-to-wire-cell-toolkit>/cfg:<path-to-wire-cell-data>
 ```
 
