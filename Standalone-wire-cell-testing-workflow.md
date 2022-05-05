@@ -26,6 +26,26 @@ spack load wire-cell-toolkit
 which wire-cell
 ```
 
+## Install Kokkos
+This section is under development.
+My Kokkos installation:
+```
+srcdir=/home/yuhw/Kokkos/kokkos
+path_to_install=/home/yuhw/sl7/kokkos
+path_to_compiler=`which g++`
+path_to_compiler=/home/yuhw//Kokkos/kokkos/bin/nvcc_wrapper
+cmake $srcdir \
+  -DCMAKE_INSTALL_PREFIX=$path_to_install \
+  -DCMAKE_CXX_COMPILER=$path_to_compiler \
+  -DCMAKE_POSITION_INDEPENDENT_CODE=On \
+  -DKokkos_CXX_STANDARD=14 \
+  -DKokkos_ENABLE_SERIAL=On \
+  -DKokkos_ENABLE_OPENMP=On \
+  -DKokkos_ENABLE_CUDA=On \
+  -DKokkos_ARCH_TURING75=On \
+  -DKokkos_ENABLE_CUDA_LAMBDA=On \
+```
+
 ## Inputs: depos in tar files
 e.g.: https://www.phy.bnl.gov/~yuhw/kokkos/sample/wire-cell-sio/pdsp/cosmic-500/1/depos.tar.bz2
 
