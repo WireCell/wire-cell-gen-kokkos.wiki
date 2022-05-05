@@ -1,3 +1,31 @@
+## Install `wire-cell-toolkit`
+This could be done in many ways, I am currently using `spack`
+```
+git clone -c feature.manyFiles=true https://github.com/spack/spack.git
+spack install wire-cell-toolkit
+. spack/share/spack/setup-env.sh
+which spack
+git clone https://github.com/WireCell/wire-cell-spack.git wct-spack
+spack repo add wct-spack
+spack install wire-cell-toolkit
+```
+
+This took hours to finish on my workstation. Good time to read some papers.
+
+check if `wire-cell-toolkit` is installed
+```
+spack list | grep wire-cell-toolkit
+```
+or
+```
+spack find --deps wire-cell-toolkit
+```
+Load `wire-cell-toolkit`
+```
+spack load wire-cell-toolkit
+which wire-cell
+```
+
 ## Inputs: depos in tar files
 e.g.: https://www.phy.bnl.gov/~yuhw/kokkos/sample/wire-cell-sio/pdsp/cosmic-500/1/depos.tar.bz2
 
