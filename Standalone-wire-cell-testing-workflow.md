@@ -3,7 +3,6 @@ This could be done in many ways, I am currently using `spack`
 ```
 git clone -c feature.manyFiles=true https://github.com/spack/spack.git
 . spack/share/spack/setup-env.sh
-spack install wire-cell-toolkit
 which spack
 git clone https://github.com/WireCell/wire-cell-spack.git wct-spack
 spack repo add wct-spack
