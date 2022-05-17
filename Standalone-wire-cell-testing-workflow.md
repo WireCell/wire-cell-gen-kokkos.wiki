@@ -45,8 +45,8 @@ cmake $srcdir \
   -DKokkos_ENABLE_CUDA_LAMBDA=On \
 ```
 
-## compile wire-cell-gen-kokkos
-
+## Compile wire-cell-gen-kokkos
+This section is under development.
 
 ## Inputs: depos in tar files
 e.g.: https://www.phy.bnl.gov/~yuhw/kokkos/sample/wire-cell-sio/pdsp/cosmic-500/1/depos.tar.bz2
