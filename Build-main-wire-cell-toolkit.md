@@ -49,3 +49,9 @@ cd wire-cell-toolkit
 export LD_LIBRARY_PATH=<path-to-install>/lib64:$LD_LIBRARY_PATH
 ```
 
+ - add path to `WIRECELL_PATH`
+```
+export WIRECELL_PATH=<path-to-source>/cfg/:$WIRECELL_PATH
+```
+
+
