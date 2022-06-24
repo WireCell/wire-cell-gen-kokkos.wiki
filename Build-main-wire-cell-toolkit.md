@@ -51,7 +51,7 @@ export LD_LIBRARY_PATH=<path-to-install>/lib64:$LD_LIBRARY_PATH
 
  - add path to `WIRECELL_PATH`
 ```
-export WIRECELL_PATH=<path-to-source>/cfg/:$WIRECELL_PATH
+export WIRECELL_PATH=<wire-ceel-gen-kokkos-source>/cfg/:<wire-cell-toolkit-source>/cfg/:<wire-cell-data>/
 ```
 
 
