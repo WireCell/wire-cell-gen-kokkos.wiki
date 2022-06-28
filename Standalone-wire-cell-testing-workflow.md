@@ -70,3 +70,11 @@ wire-cell -l stdout -L debug \
 -V output="frames.tar.bz2" \
 -c wct-sim.jsonnet
 ```
+
+## Check output results
+ - follow [this](https://github.com/WireCell/wire-cell-python#readme) to install `wire-cell-python`
+ - use similar cmds below to to visual checks in 2D or more detailed comparisons in 1D:
+```
+wirecell-plot frame -n wave in.tar.bz2 out.pdf --interactive # 2D visual check
+wirecell-plot wave_comp in1.tar.bz2 in2.tar.bz2 out.pdf --interactive # 1D comparison
+````
