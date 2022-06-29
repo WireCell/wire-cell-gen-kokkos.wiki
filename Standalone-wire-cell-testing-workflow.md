@@ -76,5 +76,5 @@ wire-cell -l stdout -L debug \
  - use similar cmds below to to visual checks in 2D or more detailed comparisons in 1D:
 ```
 wirecell-plot frame -n wave in.tar.bz2 out.pdf --interactive # 2D visual check
-wirecell-plot wave_comp in1.tar.bz2 in2.tar.bz2 out.pdf --interactive # 1D comparison
+wirecell-plot wave-comp in1.tar.bz2 in2.tar.bz2 out.pdf --interactive # 1D comparison
 ````
