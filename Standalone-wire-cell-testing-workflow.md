@@ -21,7 +21,7 @@ spack find --deps wire-cell-toolkit
 ```
 Load `wire-cell-toolkit`
 ```
-spack load wire-cell-toolkit
+spack load wire-cell-toolkit@0.21.0
 which wire-cell
 ```
 
@@ -59,7 +59,7 @@ git clone https://github.com/WireCell/wire-cell-data.git
 ```
 
 ```
-echo WIRECELL_PATH=<path-to-wire-cell-gen-kokkos>/cfg:<path-to-wire-cell-toolkit>/cfg:<path-to-wire-cell-data>
+export WIRECELL_PATH=<path-to-wire-cell-gen-kokkos>/cfg:<path-to-wire-cell-toolkit>/cfg:<path-to-wire-cell-data>
 ```
 
 ## Run
